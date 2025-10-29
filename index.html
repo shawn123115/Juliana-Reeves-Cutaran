@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juliana | Portfolio </title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+   
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-poppins bg-gradient-to-br from-purple-50 via-pink-50 to-blue-50">
+    
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50 bg-violet/100 backdrop-blur-md shadow-sm transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-6 py-4 bg-violet">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="logo-container">
+                    <a href="#" class="text-2xl font-playfair font-bold bg-gradient-to-r from-purple-800 to-pink-600 bg-clip-text text-transparent">
+                        Juls♡
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-purple-600 transition-colors duration-300">Home</a>
+                    <a href="#about" class="nav-link text-gray-700 hover:text-purple-600 transition-colors duration-300">About</a>
+                    <a href="#hobbies" class="nav-link text-gray-700 hover:text-purple-600 transition-colors duration-300">Hobbies</a>
+                    <a href="#multimedia" class="nav-link text-gray-700 hover:text-purple-600 transition-colors duration-300">Multimedia</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-purple-600 transition-colors duration-300">Contact</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden text-gray-700 focus:outline-none" id="mobile-menu-btn">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div class="hidden md:hidden mt-4 pb-4 mobile-menu" id="mobile-menu">
+                <a href="#home" class="block py-2 text-gray-700 hover:text-purple-600 transition-colors duration-300">Home</a>
+                <a href="#about" class="block py-2 text-gray-700 hover:text-purple-600 transition-colors duration-300">About</a>
+                 <a href="#hobbies" class="block py-2 text-gray-700 hover:text-purple-600 transition-colors duration-300">Hobbies</a>
+                <a href="#multimedia" class="block py-2 text-gray-700 hover:text-purple-600 transition-colors duration-300">Multimedia</a>
+                <a href="#contact" class="block py-2 text-gray-700 hover:text-purple-600 transition-colors duration-300">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-20 px-6 bg-purple">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Hero Text -->
+                <div class="text-content fade-in">
+                    <p class="text-purple-600 font-medium mb-3 tracking-wide"></p>
+                    <h1 class="text-5xl md:text-7xl font-playfair font-bold text-gray-800 mb-6 leading-tight">
+                        <span class="bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent text-center"> &nbsp Juliana Reeves N. &nbsp &nbsp &nbsp &nbsp &nbsp Cutaran</span>
+                    </h1>
+                    <p class="text-xl text-black-600 mb- leading-relaxed">
+                      &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp "Crafting beauty through creativity and heart♡"
+                    </p>
+                    
+                    
+                    <!-- Social Links -->
+                    <div class="flex gap-4 mt-8">
+                       
+                    </div>
+                </div>
+                
+                <!-- Hero Image -->
+                <div class="relative hero-image">
+                    <div class="floating-card relative w-full max-w-md mx-auto">
+                        <div class="absolute inset-0 bg-gradient-to-br from-purple-400 to-pink-400 rounded-full blur-3xl opacity-30 animate-pulse"></div>
+                        <div class="relative aspect-square rounded-3xl overflow-hidden shadow-2xl bg-gradient-to-br from-purple-200 to-pink-200">
+                            <img src="1747161337986.jpg" alt="Profile" class="w-full h-full object-cover">
+                        </div>
+                        <!-- Decorative Elements -->
+                        <div class="absolute -top-4 -right-4 w-24 h-24 bg-blue-300 rounded-full opacity-50 floating-1"></div>
+                        <div class="absolute -bottom-4 -left-4 w-32 h-32 bg-purple-300 rounded-full opacity-50 floating-2"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6">
+        <div class="container mx-auto">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-playfair font-bold text-black-800 mb-4">About Me</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-600 to-pink-600 mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
+                <!-- About Image -->
+                <div class="relative fade-in-left">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                        <img src="20250724_203712.jpg" alt="About" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-purple-500/20 to-transparent"></div>
+                    </div>
+                    
+                </div>
+                
+                <!-- About Text -->
+                <div class="fade-in-right">
+                    <h7 class="text-2xl md:text-5xl font-arial font-bold text-black-800 mb-4 space-x-6"></h7>
+                    <p class="text-black-600 mb-4 leading-relaxed ">
+                       Hi! I’m Juliana, a student at Lapu-Lapu City College currently taking up a Bachelor of Science in Industrial Technology. Life has taught me many meaningful lessons early on, shaping not only how I see the world but also how I understand myself. <br><br>
+                       Beyond academics, I find joy in simple moments — reading Wattpad stories, watching movies, and listening to music. I have a soft spot for dogs, a deep appreciation for nature, and a special love for the color violet, which reflects my calm yet creative personality. <br><br>
+                       I live by the quote, “Everything happens for a reason.” It reminds me to trust every journey, embrace growth, and find beauty in every experience that comes my way.
+
+
+  </section>
+  
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+     <!-- Hobbies Section -->
+    <section id="hobbies" class="min-h-screen flex items-center justify-center pt-20 px-6 bg-violet">
+        <div class="container mx-auto">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-800 mb-4">My Hobbies</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-600 to-pink-600 mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- hobbies Card 1 -->
+                <div class="hobbies-card bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-50 h-50 bg-gradient-to-br from-purple-500 to-pink-500 rounded-8xl flex items-center justify-center mb-10">
+                        <img src="read.jpeg" alt="About" class="w-full h-full object-cover">
+                       
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Reading Books</h3>
+                    <p class="text-gray-600 mb-4"></p>
+                    <div class="space-y-2">
+                        <div class="flex items-center gap-2">                    
+                            <span class="text-sm text-gray-600"></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- hobbies Card 2 -->
+                <div class="hobbies-card bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-50 h-50 bg-gradient-to-br from-purple-500 to-pink-500 rounded-8xl flex items-center justify-center mb-10">
+                        <img src="nature.jpeg" alt="About" class="w-full h-full object-cover">
+                       
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Nature's Trip</h3>
+                    <p class="text-gray-600 mb-4"></p>
+                    <div class="space-y-2">
+                        <div class="flex items-center gap-2">                    
+                            <span class="text-sm text-gray-600"></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- hobbies Card 3 -->
+                <div class="hobbies-card bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-50 h-50 bg-gradient-to-br from-purple-500 to-pink-500 rounded-8xl flex items-center justify-center mb-10">
+                        <img src="calligraphy.jpg" alt="About" class="w-full h-full object-cover">
+                       
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Calligraphy</h3>
+                    <p class="text-gray-600 mb-4"></p>
+                    <div class="space-y-2">
+                        <div class="flex items-center gap-2">                    
+                            <span class="text-sm text-gray-600"></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+                       
+    <!-- Multimedia Gallery Section -->
+    <section id="multimedia" class="py-20 px-6 bg-white/50">
+        <div class="container mx-auto">
+            <div class="text-center mb-12 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-800 mb-4">Multimedia</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-600 to-pink-600 mx-auto rounded-full"></div>
+            </div>
+            
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button class="filter-btn active px-8 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-full font-medium transition-all duration-300 hover:shadow-lg" data-filter="all">
+                    All
+                </button>
+                <button class="filter-btn px-8 py-3 bg-white text-gray-700 rounded-full font-medium border-2 border-gray-200 hover:border-purple-600 hover:text-purple-600 transition-all duration-300" data-filter="photos">
+                    <i class="fas fa-camera mr-2"></i>Photos
+                </button>
+                <button class="filter-btn px-8 py-3 bg-white text-gray-700 rounded-full font-medium border-2 border-gray-200 hover:border-purple-600 hover:text-purple-600 transition-all duration-300" data-filter="videos">
+                    <i class="fas fa-video mr-2"></i>Videos
+                </button>
+            </div>
+            
+            <!-- Gallery Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 max-w-7xl mx-auto" id="gallery-container">
+                
+                <!-- Photo Items -->
+                <div class="gallery-item photos" data-type="photos">
+                    <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 aspect-square">
+                        <img src="1761568926384.jpg" alt="Car" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div class="text-white">
+                                <p class="font-semibold mb-1">Autobiography</p>
+                                <p class="text-sm text-gray-300"></p>
+                            </div>
+                        </div>
+                        <div class="absolute top-4 right-4 w-10 h-10 bg-white/90 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <i class="fas fa-search-plus text-purple-600"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item photos" data-type="photos">
+                    <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 aspect-square">
+                        <img src="1761568948990.jpg" alt="Mountain" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div class="text-white">
+                                <p class="font-semibold mb-1">Wonders of Nature</p>
+                                <p class="text-sm text-gray-300">Photography</p>
+                            </div>
+                        </div>
+                        <div class="absolute top-4 right-4 w-10 h-10 bg-white/90 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <i class="fas fa-search-plus text-purple-600"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item photos" data-type="photos">
+                    <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 aspect-square">
+                        <img src="Hd7hOoxeceZK5rDn_edit.jpg" alt="Coffee" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div class="text-white">
+                                <p class="font-semibold mb-1">Under the Timezone Lights</p>
+                                <p class="text-sm text-gray-300"></p>
+                            </div>
+                        </div>
+                        <div class="absolute top-4 right-4 w-10 h-10 bg-white/90 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <i class="fas fa-search-plus text-purple-600"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item photos" data-type="photos">
+                    <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 aspect-square">
+                        <img src="1234.jpg" alt="Nature" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div class="text-white">
+                                <p class="font-semibold mb-1">Proximity</p>
+                                <p class="text-sm text-gray-300">Photography</p>
+                            </div>
+                        </div>
+                        <div class="absolute top-4 right-4 w-10 h-10 bg-white/90 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <i class="fas fa-search-plus text-purple-600"></i>
+                        </div>
+                    </div>
+                </div>
+           
+                
+                <!-- Video Items -->
+                <div class="videos" data-type="videos">
+                    <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 aspect-square">
+                        <video src="SV.mp4"></video>
+                        <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-white/90 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <i class="fas fa-play text-purple-600 text-xl ml-1"></i>
+                            </div>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div class="text-white">
+                                <p class="font-semibold mb-1">Solo Video</p>
+                                <p class="text-sm text-gray-300">Video • 0:22</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="videos" data-type="videos">
+                    <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 aspect-square">
+                        <video src="EV.mp4" ></video>
+                        <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                            <div class="w-20 h-20 bg-white/90 rounded-full flex items-center justify-center group-hover:scale-100 transition-transform duration-300">
+                                <i class="fas fa-play text-purple-600 text-xl ml-1"></i>
+                            </div>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div class="text-white">
+                                <p class="font-semibold mb-1">Educational Video</p>
+                                <p class="text-sm text-gray-300">Video • 1:33</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                
+            </div>
+        </div>
+    </section>
+<br>
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-800 mb-4">Get In Touch</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-600 to-pink-600 mx-auto rounded-full mb-6"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="space-y-8 fade-in-left">
+                    <div class="flex items-start gap-4">
+                        <div class="w-14 h-14 bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-envelope text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Email</h3>
+                            <p class="text-gray-600">cutaran.julianareeves@llcc.edu.ph</p>
+    
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4">
+                        <div class="w-14 h-14 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-2xl flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-phone text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Phone</h3>
+                            <p class="text-gray-600">0910-253-9568</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4">
+                        <div class="w-14 h-14 bg-gradient-to-br from-green-500 to-emerald-500 rounded-2xl flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-map-marker-alt text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Location</h3>
+                            <p class="text-gray-600">Gun-ob, Lapu- Lapu City</p>
+                        </div>
+                    </div>
+                    
+                   <!-- Social Links -->
+                    <div class="pt-8">
+                        <h3 class="text-xl font-bold text-gray-800 mb-4"></h3>
+                        <div class="flex gap-4">
+                           
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="bg-white rounded-3xl shadow-2xl p-8 fade-in-right">
+                    <form class="space-y-6">
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Name</label>
+                            <input type="text" class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-purple-600 focus:outline-none transition-colors" placeholder="Your Name">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-purple-600 focus:outline-none transition-colors" placeholder="your@email.com">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Subject</label>
+                            <input type="text" class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-purple-600 focus:outline-none transition-colors" placeholder="Project Discussion">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">Message</label>
+                            <textarea rows="5" class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-purple-600 focus:outline-none transition-colors resize-none" placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-xl font-medium hover:shadow-lg transform hover:-translate-y-1 transition-all duration-300">
+                            Send Message
+                            <i class="fas fa-paper-plane ml-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-6">
+        <div class="container text-center">
+           
+
+            
+            <div class=" border--100 pt-2">
+                <p class="text-gray-200">
+                    &copy; 2025 Juliana♡. All rights reserved. 
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-top" class="fixed bottom-8 right-8 w-14 h-14 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-full shadow-lg opacity-0 invisible hover:shadow-xl transform hover:scale-110 transition-all duration-300 z-50">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
